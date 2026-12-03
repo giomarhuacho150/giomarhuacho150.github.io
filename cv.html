@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Currículum Vitae de Giomar Huacho — Técnico de Sistemas Microinformáticos y Redes."
+        />
+        <title>Currículum | Giomar Huacho</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <div class="ripple-background" aria-hidden="true"></div>
+
+        <button id="toggle-water" class="water-pill-btn" type="button" aria-pressed="true">
+            <span class="status-dot"></span>
+            <span class="water-label">Agua</span>
+        </button>
+
+        <nav class="island-nav" aria-label="Navegación principal">
+            <a href="index.html" class="island-logo">GSC</a>
+            <span class="island-divider" aria-hidden="true"></span>
+            <div class="island-links">
+                <a href="index.html" class="island-link">Home</a>
+                <a href="cv.html" class="island-link active" aria-current="page">Currículum</a>
+                <a href="portafolio.html" class="island-link">Portafolio</a>
+                <a href="contacto.html" class="island-link">Contacto</a>
+            </div>
+        </nav>
+
+        <main class="cv-page">
+            <div class="page-header">
+                <h1 class="title-main">Currículum</h1>
+                <p class="subtitle-main">PERFIL Y TRAYECTORIA</p>
+            </div>
+
+            <!-- BLOQUE SUPERIOR DE 2 COLUMNAS -->
+            <div class="cv-layout">
+                <!-- COLUMNA IZQUIERDA: FOTO CUADRADA + PDF ARRIBA · INSIGNIAS ABAJO -->
+                <aside class="cv-col cv-col-left" aria-label="Perfil visual e insignias">
+                    <div class="ios-glass cv-photo-card reveal">
+                        <div class="cv-photo-frame">
+                            <img src="Giomar123.jpg" alt="Giomar Huacho" />
+                        </div>
+                        <a href="CV_Giomar.pdf" download class="btn-cv-pdf">
+                            <i class="fas fa-file-arrow-down"></i>
+                            <span>Descargar CV (PDF)</span>
+                        </a>
+                    </div>
+
+                    <section class="ios-glass cv-badges-card reveal" aria-label="Insignias oficiales Cisco">
+                        <h2 class="cv-card-label">Insignias</h2>
+                        <div class="badge-grid">
+                            <div class="badge-item">
+                                <div class="badge-frame">
+                                    <img
+                                        src="Insignia.png"
+                                        alt="Insignia Cisco Networking Academy Learn-A-Thon 2026"
+                                        loading="lazy"
+                                    />
+                                </div>
+                                <div>
+                                    <span class="badge-name">CCNA · Redes</span>
+                                    <span class="badge-issuer">Cisco Academy</span>
+                                </div>
+                            </div>
+
+                            <div class="badge-item">
+                                <div class="badge-frame">
+                                    <img
+                                        src="Insignia2.png"
+                                        alt="Insignia Cisco Junior Cybersecurity Analyst"
+                                        loading="lazy"
+                                    />
+                                </div>
+                                <div>
+                                    <span class="badge-name">Ciberseguridad Jr.</span>
+                                    <span class="badge-issuer">Cisco Verified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+
+                <!-- COLUMNA DERECHA: TRAYECTORIA EDITORIAL + CHIPS DE HABILIDADES -->
+                <div class="cv-col cv-col-right">
+                    <article class="ios-glass cv-main-card reveal">
+                        <header class="cv-identity">
+                            <h2>Giomar Huacho</h2>
+                            <p class="cv-role-title">Técnico de Sistemas Microinformáticos y Redes</p>
+                            <div class="cv-contact-line">
+                                <span>
+                                    <i class="fas fa-location-dot"></i>
+                                    L'Hospitalet de Llobregat, Barcelona
+                                </span>
+                                <a href="tel:+34656309215">
+                                    <i class="fas fa-phone"></i>
+                                    +34 656 30 92 15
+                                </a>
+                                <a href="mailto:giomarhuacho150@gmail.com">
+                                    <i class="fas fa-envelope"></i>
+                                    giomarhuacho150@gmail.com
+                                </a>
+                            </div>
+                        </header>
+
+                        <!-- Línea de tiempo vertical limpia -->
+                        <div class="cv-timeline" aria-label="Experiencia y formación">
+                            <section class="cv-timeline-item">
+                                <span class="cv-timeline-dot" aria-hidden="true"></span>
+                                <div class="cv-timeline-meta">
+                                    <span class="cv-timeline-kind">Experiencia</span>
+                                    <span class="cv-date-pill">Ago 2026 · Presente</span>
+                                </div>
+                                <h3>Técnico de Hardware y Logística</h3>
+                                <p class="cv-place">Life Informática · Prácticas</p>
+                                <ul class="cv-clean-list">
+                                    <li>
+                                        Verificación en banco de pruebas de placas base (Intel y AMD) y monitores,
+                                        diagnosticando fallos de arranque y tramitando garantías RMA.
+                                    </li>
+                                    <li>
+                                        Recepción de mercancía, preparación de pedidos y control diario de stock en el
+                                        sistema informático de almacén.
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="cv-timeline-item">
+                                <span class="cv-timeline-dot" aria-hidden="true"></span>
+                                <div class="cv-timeline-meta">
+                                    <span class="cv-timeline-kind">Formación</span>
+                                    <span class="cv-date-pill">2025 · Presente</span>
+                                </div>
+                                <h3>CFGM Sistemas Microinformáticos y Redes</h3>
+                                <p class="cv-place">Institut Provençana · SMIX (2.º curso)</p>
+                                <ul class="cv-clean-list">
+                                    <li>
+                                        Diseño de redes LAN, subredes VLSM, segmentación por VLANs y configuración de
+                                        switches y routers en Cisco IOS.
+                                    </li>
+                                    <li>
+                                        Administración de Linux y Windows Server, seguridad perimetral y montaje y
+                                        reparación de equipos microinformáticos.
+                                    </li>
+                                </ul>
+                            </section>
+                        </div>
+
+                        <!-- Competencias escaneables con píldoras limpias -->
+                        <section class="cv-skills-editorial" aria-label="Competencias clave">
+                            <h3 class="cv-card-label">Competencias clave</h3>
+                            <div class="cv-skills-grid">
+                                <div class="cv-skill-group">
+                                    <h4><i class="fas fa-network-wired"></i> Redes y Seguridad</h4>
+                                    <div class="skill-chip-list">
+                                        <span class="skill-chip">Cisco IOS</span>
+                                        <span class="skill-chip">VLANs &amp; Trunking</span>
+                                        <span class="skill-chip">Subredes VLSM</span>
+                                        <span class="skill-chip">OPNsense</span>
+                                        <span class="skill-chip">DHCP</span>
+                                    </div>
+                                </div>
+
+                                <div class="cv-skill-group">
+                                    <h4><i class="fas fa-screwdriver-wrench"></i> Hardware y Taller</h4>
+                                    <div class="skill-chip-list">
+                                        <span class="skill-chip">Diagnóstico VRM / RMA</span>
+                                        <span class="skill-chip">Banco de Pruebas</span>
+                                        <span class="skill-chip">Multímetro</span>
+                                        <span class="skill-chip">Intel / AMD</span>
+                                    </div>
+                                </div>
+
+                                <div class="cv-skill-group">
+                                    <h4><i class="fas fa-terminal"></i> Sistemas y Automatización</h4>
+                                    <div class="skill-chip-list">
+                                        <span class="skill-chip">CachyOS / Arch</span>
+                                        <span class="skill-chip">Windows Server</span>
+                                        <span class="skill-chip">Bash</span>
+                                        <span class="skill-chip">Python</span>
+                                    </div>
+                                </div>
+
+                                <div class="cv-skill-group">
+                                    <h4><i class="fas fa-language"></i> Idiomas</h4>
+                                    <div class="skill-chip-list">
+                                        <span class="skill-chip">Castellano · Nativo</span>
+                                        <span class="skill-chip">Catalán · Avanzado</span>
+                                        <span class="skill-chip">Inglés · Técnico</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </article>
+                </div>
+            </div>
+
+            <!-- SECCIÓN PROTAGONISTA DE CERTIFICADOS A ANCHO COMPLETO -->
+            <section class="cv-certs-showcase" aria-label="Certificados oficiales a tamaño completo">
+                <div class="cv-certs-header reveal">
+                    <h2>Certificados Oficiales</h2>
+                    <span>Cisco Networking Academy</span>
+                </div>
+
+                <div class="cert-showcase-grid">
+                    <!-- Tarjeta Grande 1: CCNA -->
+                    <article
+                        class="ios-glass cert-showcase-card reveal"
+                        role="button"
+                        tabindex="0"
+                        data-lightbox="Certificado.jpg"
+                        data-alt="Certificado Cisco CCNA: Introducción a las redes — Giomar Huacho"
+                        aria-label="Ampliar certificado CCNA: Introducción a las redes"
+                    >
+                        <div class="cert-showcase-media">
+                            <img
+                                src="Certificado.jpg"
+                                alt="Certificado Cisco CCNA: Introducción a las redes"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="cert-showcase-footer">
+                            <div class="cert-showcase-info">
+                                <span class="cert-showcase-eyebrow">Cisco Networking Academy</span>
+                                <h3>CCNA: Introducción a las redes</h3>
+                                <p>Institut Provençana · 15 jun 2026</p>
+                            </div>
+                            <span class="cert-expand-pill">
+                                <i class="fas fa-expand"></i>
+                                <span>Ampliar</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta Grande 2: Ciberseguridad -->
+                    <article
+                        class="ios-glass cert-showcase-card reveal"
+                        role="button"
+                        tabindex="0"
+                        data-lightbox="juniorciber.jpg"
+                        data-alt="Certificado Cisco: Analista Junior en Ciberseguridad — Giomar Huacho"
+                        aria-label="Ampliar certificado Analista Junior en Ciberseguridad"
+                    >
+                        <div class="cert-showcase-media">
+                            <img
+                                src="juniorciber.jpg"
+                                alt="Certificado Carrera Profesional de Analista Junior en Ciberseguridad"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="cert-showcase-footer">
+                            <div class="cert-showcase-info">
+                                <span class="cert-showcase-eyebrow">Cisco Verified Path</span>
+                                <h3>Analista Junior en Ciberseguridad</h3>
+                                <p>Cisco Networking Academy · 31 oct 2026</p>
+                            </div>
+                            <span class="cert-expand-pill">
+                                <i class="fas fa-expand"></i>
+                                <span>Ampliar</span>
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <div class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Certificado ampliado">
+            <button type="button" class="lightbox-close-btn" aria-label="Cerrar vista ampliada">
+                <i class="fas fa-xmark"></i> Cerrar
+            </button>
+            <img alt="" />
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Contacto de Giomar Huacho — Sistemas Microinformáticos y Redes." />
+        <title>Contacto | Giomar Huacho</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <div class="ripple-background" aria-hidden="true"></div>
+
+        <button id="toggle-water" class="water-pill-btn" type="button" aria-pressed="true">
+            <span class="status-dot"></span>
+            <span class="water-label">Agua</span>
+        </button>
+
+        <nav class="island-nav" aria-label="Navegación principal">
+            <a href="index.html" class="island-logo">GSC</a>
+            <span class="island-divider" aria-hidden="true"></span>
+            <div class="island-links">
+                <a href="index.html" class="island-link">Home</a>
+                <a href="cv.html" class="island-link">Currículum</a>
+                <a href="portafolio.html" class="island-link">Portafolio</a>
+                <a href="contacto.html" class="island-link active" aria-current="page">Contacto</a>
+            </div>
+        </nav>
+
+        <main class="contact-main">
+            <section class="ios-glass contact-card" aria-label="Tarjeta de contacto">
+                <div class="poster-avatar-ring">
+                    <img src="pez.jpg" alt="Giomar Huacho" />
+                </div>
+
+                <h1 class="title-main">¡Hola!</h1>
+
+                <div class="poster-email-row">
+                    <div
+                        class="email-copy-box"
+                        id="emailCopyBox"
+                        role="button"
+                        tabindex="0"
+                        aria-label="Copiar correo giomarhuacho150@gmail.com"
+                    >
+                        <span class="email-address">giomarhuacho150@gmail.com</span>
+                        <span class="copy-pill-btn" id="copyPillBtn">
+                            <i class="far fa-copy"></i>
+                            <span>Copiar</span>
+                        </span>
+                    </div>
+
+                    <a
+                        href="mailto:giomarhuacho150@gmail.com"
+                        class="mailto-circle-btn"
+                        title="Enviar correo directo"
+                        aria-label="Enviar correo a giomarhuacho150@gmail.com"
+                    >
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+
+                <div class="macos-social-dock" id="socialDock" aria-label="Redes sociales">
+                    <a
+                        href="https://discord.gg/VZRFPQ6E"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="discord"
+                        data-label="Discord"
+                        aria-label="Discord"
+                    >
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a
+                        href="https://youtube.com/@giomarhuacho?si=Xm6kuplZoX2or1DK"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="youtube"
+                        data-label="YouTube"
+                        aria-label="YouTube"
+                    >
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a
+                        href="https://www.instagram.com/giomarr_huacho?mdxt=MWRhcjRtMnF2Ym5rNg=="
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="instagram"
+                        data-label="Instagram"
+                        aria-label="Instagram"
+                    >
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a
+                        href="https://www.tiktok.com/@giomarhuacho?is_from_webapp=1&sender_device=pc"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="tiktok"
+                        data-label="TikTok"
+                        aria-label="TikTok"
+                    >
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a
+                        href="https://wa.me/+34656309215"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="whatsapp"
+                        data-label="WhatsApp"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a
+                        href="https://github.com/giomarhuacho150"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="dock-item"
+                        data-net="github"
+                        data-label="GitHub"
+                        aria-label="GitHub"
+                    >
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <script src="app.js"></script>
+        <script>
+            (function () {
+                /* Copiado animado con check celeste */
+                var box = document.getElementById("emailCopyBox");
+                var pill = document.getElementById("copyPillBtn");
+                if (box && pill) {
+                    var resetTimer = 0;
+                    function triggerCopy() {
+                        var email = "giomarhuacho150@gmail.com";
+                        function showCopied() {
+                            pill.classList.add("copied");
+                            pill.innerHTML = '<i class="fas fa-check"></i><span>¡Copiado!</span>';
+                            clearTimeout(resetTimer);
+                            resetTimer = setTimeout(function () {
+                                pill.classList.remove("copied");
+                                pill.innerHTML = '<i class="far fa-copy"></i><span>Copiar</span>';
+                            }, 2000);
+                        }
+
+                        if (navigator.clipboard && navigator.clipboard.writeText) {
+                            navigator.clipboard.writeText(email).then(showCopied).catch(fallbackCopy);
+                        } else {
+                            fallbackCopy();
+                        }
+
+                        function fallbackCopy() {
+                            var ta = document.createElement("textarea");
+                            ta.value = email;
+                            ta.style.position = "fixed";
+                            ta.style.opacity = "0";
+                            document.body.appendChild(ta);
+                            ta.select();
+                            try {
+                                document.execCommand("copy");
+                            } catch (e) {}
+                            document.body.removeChild(ta);
+                            showCopied();
+                        }
+                    }
+
+                    box.addEventListener("click", triggerCopy);
+                    box.addEventListener("keydown", function (e) {
+                        if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            triggerCopy();
+                        }
+                    });
+                }
+
+                /* Reacción suave de vecinos en el Dock estilo macOS */
+                var dockItems = Array.prototype.slice.call(document.querySelectorAll("#socialDock .dock-item"));
+                dockItems.forEach(function (item, idx) {
+                    item.addEventListener("pointerenter", function (e) {
+                        if (e.pointerType && e.pointerType !== "mouse") return;
+                        dockItems.forEach(function (el, j) {
+                            el.classList.toggle("is-neighbor", Math.abs(j - idx) === 1);
+                        });
+                    });
+                    item.addEventListener("pointerleave", function () {
+                        dockItems.forEach(function (el) {
+                            el.classList.remove("is-neighbor");
+                        });
+                    });
+                });
+            })();
+        </script>
+    </body>
+</html>

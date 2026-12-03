@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Proyectos personales de Giomar Huacho — Hardware, Redes y Software." />
+        <title>Portafolio | Giomar Huacho</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <div class="ripple-background" aria-hidden="true"></div>
+
+        <button id="toggle-water" class="water-pill-btn" type="button" aria-pressed="true">
+            <span class="status-dot"></span>
+            <span class="water-label">Agua</span>
+        </button>
+
+        <nav class="island-nav" aria-label="Navegación principal">
+            <a href="index.html" class="island-logo">GSC</a>
+            <span class="island-divider" aria-hidden="true"></span>
+            <div class="island-links">
+                <a href="index.html" class="island-link">Home</a>
+                <a href="cv.html" class="island-link">Currículum</a>
+                <a href="portafolio.html" class="island-link active" aria-current="page">Portafolio</a>
+                <a href="contacto.html" class="island-link">Contacto</a>
+            </div>
+        </nav>
+
+        <main class="portfolio-page">
+            <div class="page-header">
+                <h1 class="title-main">Mis Proyectos</h1>
+                <p class="subtitle-main">HERRAMIENTAS Y CREACIONES PERSONALES</p>
+            </div>
+
+            <div class="portfolio-stack">
+                <!-- =========================================================
+                     TARJETA 1: SCRIPTS PENSADOS PARA EL DÍA A DÍA (CARRUSEL 3 EN 1)
+                     ========================================================= -->
+                <article class="ios-glass project-card scripts-hero-card reveal">
+                    <div class="carousel-stage-wrap">
+                        <!-- Controles discretos tipo iOS -->
+                        <div class="carousel-nav-bar">
+                            <span class="carousel-slide-label" id="carouselSlideLabel">
+                                1 / 3 · NitroSense Aero v2.6
+                            </span>
+
+                            <div class="carousel-controls">
+                                <button
+                                    type="button"
+                                    class="carousel-arrow"
+                                    id="carouselPrev"
+                                    aria-label="Herramienta anterior"
+                                >
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+
+                                <div class="carousel-dots" role="tablist" aria-label="Selector de scripts">
+                                    <button
+                                        type="button"
+                                        class="carousel-dot active"
+                                        data-slide="0"
+                                        role="tab"
+                                        aria-selected="true"
+                                        aria-label="NitroSense Aero v2.6"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="carousel-dot"
+                                        data-slide="1"
+                                        role="tab"
+                                        aria-selected="false"
+                                        aria-label="Hardware Bench Check"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="carousel-dot"
+                                        data-slide="2"
+                                        role="tab"
+                                        aria-selected="false"
+                                        aria-label="Mini Cisco Packet Tracer"
+                                    ></button>
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="carousel-arrow"
+                                    id="carouselNext"
+                                    aria-label="Siguiente herramienta"
+                                >
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Pista deslizante con los 3 entornos -->
+                        <div class="carousel-track" id="scriptsCarouselTrack">
+                            <!-- SLIDE 1: NITROSENSE AERO v2.6 -->
+                            <div class="carousel-slide">
+                                <div class="slide-start-overlay" id="aeroStartOverlay">
+                                    <button type="button" class="btn-start-app" id="startAeroBtn">
+                                        <i class="fas fa-play"></i>
+                                        <span>Empezar</span>
+                                    </button>
+                                    <span class="start-caption">NitroSense Aero v2.6 · Control Térmico &amp; Energía</span>
+                                </div>
+
+                                <div class="aero-tui-wrap">
+                                    <div class="aero-frame">
+                                        <div class="aero-top-titlebar">
+                                            <span class="aero-brand-left">🌐 NITROSENSE AERO v2.6</span>
+                                            <span class="aero-brand-right">💧 ACER NITRO V15 · CACHYOS</span>
+                                        </div>
+
+                                        <div class="aero-subbar">
+                                            <span>🫧 TELEMETRÍA CRISTAL DEL SISTEMA</span>
+                                            <span class="aero-sub-right">
+                                                <span>🕒 <span id="aeroClock">03:19:49</span></span>
+                                                <span class="aero-live-pill">● AERO</span>
+                                            </span>
+                                        </div>
+
+                                        <div class="aero-grid-2col">
+                                            <!-- CPU & RAM -->
+                                            <div class="aero-cell">
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key-bright">CPU</span>
+                                                    <span class="aero-val-cyan" id="aeroCpuTemp">49°C</span>
+                                                    <span class="aero-bar-track">
+                                                        <span
+                                                            class="aero-bar-fill"
+                                                            id="aeroCpuBar"
+                                                            style="width: 18%"
+                                                        ></span>
+                                                    </span>
+                                                    <span class="aero-val-green" id="aeroCpuPct">18%</span>
+                                                </div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">FREQ</span>
+                                                    <span class="aero-val-cyan" id="aeroCpuFreq">2.65 GHz</span>
+                                                    <span class="aero-val-muted">(Core i9-13900H)</span>
+                                                </div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">RAM</span>
+                                                    <span class="aero-key-bright">10/31 GiB</span>
+                                                    <span class="aero-bar-track">
+                                                        <span class="aero-bar-fill" style="width: 33%"></span>
+                                                    </span>
+                                                    <span class="aero-val-green">33%</span>
+                                                </div>
+                                            </div>
+
+                                            <!-- GPU & PERF -->
+                                            <div class="aero-cell">
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key-bright">GPU</span>
+                                                    <span class="aero-val-green" id="aeroGpuTemp">39°C</span>
+                                                    <span class="aero-bar-track">
+                                                        <span
+                                                            class="aero-bar-fill"
+                                                            id="aeroGpuBar"
+                                                            style="width: 12%"
+                                                        ></span>
+                                                    </span>
+                                                    <span class="aero-val-green" id="aeroGpuPct">12%</span>
+                                                </div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">PWR</span>
+                                                    <span class="aero-val-green" id="aeroGpuWatt">24 W</span>
+                                                    <span class="aero-val-muted">(RTX 5050 Laptop)</span>
+                                                </div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">PERF</span>
+                                                    <span class="aero-val-cyan" id="aeroPerfLabel">💠 GAMING 90%</span>
+                                                </div>
+                                            </div>
+
+                                            <!-- Refrigeración Linuwu-Sense -->
+                                            <div class="aero-cell">
+                                                <div class="aero-section-head">🌬️ REFRIGERACIÓN LINUWU-SENSE</div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">CPU FAN</span>
+                                                    <span class="aero-val-cyan" id="aeroCpuRpm">4007 RPM</span>
+                                                    <span class="aero-bar-track">
+                                                        <span
+                                                            class="aero-bar-fill"
+                                                            id="aeroCpuFanBar"
+                                                            style="width: 58%"
+                                                        ></span>
+                                                    </span>
+                                                </div>
+                                            </div>
+
+                                            <!-- Modo & GPU Fan -->
+                                            <div class="aero-cell">
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">MODO</span>
+                                                    <span class="aero-val-green" id="aeroFanModeLabel"
+                                                        >🌿 AUTO (BIOS)</span
+                                                    >
+                                                </div>
+                                                <div class="aero-metric-line">
+                                                    <span class="aero-key">GPU FAN</span>
+                                                    <span class="aero-val-green" id="aeroGpuRpm">4015 RPM</span>
+                                                    <span class="aero-bar-track">
+                                                        <span
+                                                            class="aero-bar-fill"
+                                                            id="aeroGpuFanBar"
+                                                            style="width: 60%"
+                                                        ></span>
+                                                    </span>
+                                                </div>
+                                            </div>
+
+                                            <!-- Opciones Turbinas -->
+                                            <div class="aero-cell">
+                                                <div class="aero-section-head">❄️ FLUJO DE AIRE &amp; TURBINAS</div>
+                                                <div class="aero-btn-grid">
+                                                    <button
+                                                        type="button"
+                                                        class="aero-opt-btn active"
+                                                        data-aero-fan="1"
+                                                    >
+                                                        <span>[1]</span> Auto (BIOS)
+                                                    </button>
+                                                    <button type="button" class="aero-opt-btn" data-aero-fan="2">
+                                                        <span>[2]</span> Brisa 50%
+                                                    </button>
+                                                    <button type="button" class="aero-opt-btn" data-aero-fan="3">
+                                                        <span>[3]</span> Turbo 100%
+                                                    </button>
+                                                </div>
+                                            </div>
+
+                                            <!-- Opciones Energía -->
+                                            <div class="aero-cell">
+                                                <div class="aero-section-head">🌿 ENERGÍA &amp; PERFILES DE CPU</div>
+                                                <div class="aero-btn-grid">
+                                                    <button type="button" class="aero-opt-btn" data-aero-pwr="6">
+                                                        <span>[6]</span> 🌐 Aero 100%
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        class="aero-opt-btn active"
+                                                        data-aero-pwr="7"
+                                                    >
+                                                        <span>[7]</span> 💠 Gaming 90%
+                                                    </button>
+                                                    <button type="button" class="aero-opt-btn" data-aero-pwr="8">
+                                                        <span>[8]</span> 🍃 Eco
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="aero-status-bar">
+                                            <span class="aero-status-msg" id="aeroStatusMsg">
+                                                🫧 Interfaz Frutiger Aero v2.6 iniciada correctamente.
+                                            </span>
+                                            <span class="aero-credit-tag">
+                                                [ 🐬 Hecho por Giomar Huacho y Clementine ]
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SLIDE 2: HARDWARE BENCH CHECK -->
+                            <div class="carousel-slide">
+                                <div class="slide-start-overlay" id="benchStartOverlay">
+                                    <button type="button" class="btn-start-app" id="startBenchBtn">
+                                        <i class="fas fa-play"></i>
+                                        <span>Empezar</span>
+                                    </button>
+                                    <span class="start-caption">Hardware Bench Check · Diagnóstico de Taller</span>
+                                </div>
+
+                                <div class="bench-app-wrap">
+                                    <div class="bench-top-header">
+                                        <div class="bench-title-group">
+                                            <div class="bench-app-icon">
+                                                <i class="fas fa-microchip"></i>
+                                            </div>
+                                            <div>
+                                                <h3>Hardware Bench Check</h3>
+                                                <p>Verificación rápida de componentes en banco de pruebas</p>
+                                            </div>
+                                        </div>
+                                        <span class="bench-state-pill" id="benchStatePill">Listo</span>
+                                    </div>
+
+                                    <div class="bench-modules-list">
+                                        <div class="bench-row">
+                                            <div class="bench-mod-info">
+                                                <span class="bench-mod-icon"><i class="fas fa-microchip"></i></span>
+                                                <span class="bench-mod-name">CPU</span>
+                                            </div>
+                                            <div class="bench-progress-track">
+                                                <div class="bench-progress-fill"></div>
+                                            </div>
+                                            <div class="bench-mod-result"><span>Pendiente</span></div>
+                                        </div>
+
+                                        <div class="bench-row">
+                                            <div class="bench-mod-info">
+                                                <span class="bench-mod-icon"><i class="fas fa-memory"></i></span>
+                                                <span class="bench-mod-name">Memoria RAM</span>
+                                            </div>
+                                            <div class="bench-progress-track">
+                                                <div class="bench-progress-fill"></div>
+                                            </div>
+                                            <div class="bench-mod-result"><span>Pendiente</span></div>
+                                        </div>
+
+                                        <div class="bench-row">
+                                            <div class="bench-mod-info">
+                                                <span class="bench-mod-icon"><i class="fas fa-hard-drive"></i></span>
+                                                <span class="bench-mod-name">NVMe (SMART)</span>
+                                            </div>
+                                            <div class="bench-progress-track">
+                                                <div class="bench-progress-fill"></div>
+                                            </div>
+                                            <div class="bench-mod-result"><span>Pendiente</span></div>
+                                        </div>
+
+                                        <div class="bench-row">
+                                            <div class="bench-mod-info">
+                                                <span class="bench-mod-icon"><i class="fas fa-display"></i></span>
+                                                <span class="bench-mod-name">GPU</span>
+                                            </div>
+                                            <div class="bench-progress-track">
+                                                <div class="bench-progress-fill"></div>
+                                            </div>
+                                            <div class="bench-mod-result"><span>Pendiente</span></div>
+                                        </div>
+
+                                        <div class="bench-row">
+                                            <div class="bench-mod-info">
+                                                <span class="bench-mod-icon"><i class="fas fa-bolt"></i></span>
+                                                <span class="bench-mod-name">Voltajes / Temp</span>
+                                            </div>
+                                            <div class="bench-progress-track">
+                                                <div class="bench-progress-fill"></div>
+                                            </div>
+                                            <div class="bench-mod-result"><span>Pendiente</span></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="bench-summary-footer" id="benchSummaryFooter">
+                                        <span id="benchSummaryText">
+                                            Pulsa Empezar para comprobar el estado eléctrico y térmico del equipo.
+                                        </span>
+                                        <button
+                                            type="button"
+                                            class="btn-bench-rerun"
+                                            id="benchRerunBtn"
+                                            style="display: none"
+                                        >
+                                            Repetir test
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SLIDE 3: MINI CISCO PACKET TRACER -->
+                            <div class="carousel-slide">
+                                <div class="slide-start-overlay" id="ptStartOverlay">
+                                    <button type="button" class="btn-start-app" id="startPtBtn">
+                                        <i class="fas fa-play"></i>
+                                        <span>Empezar</span>
+                                    </button>
+                                    <span class="start-caption">Mini Cisco Packet Tracer · Laboratorio Interactivo</span>
+                                </div>
+
+                                <div class="pt-lab-wrap">
+                                    <div class="pt-toolbar">
+                                        <div class="pt-tool-left">
+                                            <button type="button" class="pt-btn" id="ptCableModeBtn" title="Conectar dos equipos">
+                                                <i class="fas fa-plug"></i> Cablear
+                                            </button>
+                                            <button type="button" class="pt-btn" id="ptCutModeBtn" title="Desconectar cable">
+                                                <i class="fas fa-scissors"></i> Cortar
+                                            </button>
+                                            <button type="button" class="pt-btn" id="ptSendPduBtn" title="Enviar sobre PDU entre un PC y el Servidor">
+                                                <i class="fas fa-envelope"></i> Enviar Paquete
+                                            </button>
+                                            <button type="button" class="pt-btn" id="ptOpenRouterCliBtn" title="Abrir consola Cisco IOS del Router">
+                                                <i class="fas fa-terminal"></i> CLI Router
+                                            </button>
+                                            <button type="button" class="pt-btn" id="ptResetBtn" title="Reiniciar topología">
+                                                <i class="fas fa-rotate-left"></i> Reiniciar
+                                            </button>
+                                        </div>
+
+                                        <div class="pt-tray-right" aria-label="Añadir equipos opcionales">
+                                            <span class="pt-tray-label">Añadir:</span>
+                                            <button type="button" class="pt-tray-btn" data-add-device="laptop">
+                                                + Laptop
+                                            </button>
+                                            <button type="button" class="pt-tray-btn" data-add-device="firewall">
+                                                + Firewall
+                                            </button>
+                                            <button type="button" class="pt-tray-btn" data-add-device="wifi">
+                                                + Wi-Fi AP
+                                            </button>
+                                            <button type="button" class="pt-tray-btn" data-add-device="printer">
+                                                + Impresora
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-status-strip" id="ptStatusStrip">
+                                        <span id="ptHintStatus">
+                                            Pulsa «Cablear» para unir los equipos o clica cualquier nodo para configurarlo.
+                                        </span>
+                                    </div>
+
+                                    <div class="pt-canvas" id="ptCanvas">
+                                        <svg class="pt-cables-svg" id="ptCablesSvg"></svg>
+
+                                        <!-- PC-1 (Izquierda) -->
+                                        <div class="pt-node" data-node="pc1">
+                                            <span class="pt-node-led" data-led="pc1"></span>
+                                            <svg viewBox="0 0 36 36" fill="none">
+                                                <rect x="4" y="5" width="28" height="19" rx="3.2" fill="#0f2942" stroke="#0284c7" stroke-width="1.6"/>
+                                                <rect x="6.5" y="7.5" width="23" height="14" rx="1.6" fill="#38bdf8"/>
+                                                <path d="M7 8h11l-5 13H7V8z" fill="#7dd3fc" opacity="0.55"/>
+                                                <rect x="15" y="24" width="6" height="4" fill="#64748b"/>
+                                                <rect x="9" y="28" width="18" height="2.8" rx="1.4" fill="#334155"/>
+                                                <circle cx="27" cy="22.3" r="1" fill="#34d399"/>
+                                            </svg>
+                                            <span class="pt-node-title">PC-1</span>
+                                            <span class="pt-node-ip" data-ip-label="pc1">192.168.1.11</span>
+                                        </div>
+
+                                        <!-- Switch Cisco -->
+                                        <div class="pt-node" data-node="sw">
+                                            <span class="pt-node-led up" data-led="sw"></span>
+                                            <svg viewBox="0 0 36 36" fill="none">
+                                                <path d="M4 14l5-4h23l-4 4H4z" fill="#38bdf8"/>
+                                                <rect x="4" y="14" width="24" height="11" rx="2" fill="#0284c7" stroke="#0369a1" stroke-width="1.4"/>
+                                                <path d="M28 14l4-4v11l-4 4V14z" fill="#0369a1"/>
+                                                <path d="M9 11.8h7m-2-1.2l2 1.2-2 1.2M23 12.2h-7m2-1.2l-2 1.2 2 1.2" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+                                                <rect x="7" y="17" width="3" height="2.6" rx="0.5" fill="#082f49"/>
+                                                <rect x="11.5" y="17" width="3" height="2.6" rx="0.5" fill="#082f49"/>
+                                                <rect x="16" y="17" width="3" height="2.6" rx="0.5" fill="#082f49"/>
+                                                <rect x="20.5" y="17" width="3" height="2.6" rx="0.5" fill="#082f49"/>
+                                                <circle cx="8.5" cy="22.2" r="1.1" fill="#4ade80"/>
+                                                <circle cx="13" cy="22.2" r="1.1" fill="#4ade80"/>
+                                                <circle cx="17.5" cy="22.2" r="1.1" fill="#4ade80"/>
+                                                <circle cx="22" cy="22.2" r="1.1" fill="#38bdf8"/>
+                                            </svg>
+                                            <span class="pt-node-title">Switch</span>
+                                            <span class="pt-node-ip">SW-2960</span>
+                                        </div>
+
+                                        <!-- Router Cisco cilíndrico -->
+                                        <div class="pt-node" data-node="router">
+                                            <span class="pt-node-led down" data-led="router"></span>
+                                            <svg viewBox="0 0 36 36" fill="none">
+                                                <path d="M5 14v9c0 3.6 5.8 6.5 13 6.5s13-2.9 13-6.5v-9H5z" fill="#0284c7" stroke="#0369a1" stroke-width="1.4"/>
+                                                <ellipse cx="18" cy="14" rx="13" ry="6.5" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+                                                <path d="M18 9.6v3.3m0 2.2v3.3M11.5 14h4.2m4.6 0h4.2" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+                                                <circle cx="13" cy="23.5" r="1.2" fill="#7dd3fc"/>
+                                                <circle cx="18" cy="24.2" r="1.2" fill="#4ade80"/>
+                                                <circle cx="23" cy="23.5" r="1.2" fill="#7dd3fc"/>
+                                            </svg>
+                                            <span class="pt-node-title">Router</span>
+                                            <span class="pt-node-ip" id="ptRouterIpLabel">g0/0 down</span>
+                                        </div>
+
+                                        <!-- Servidor Rack -->
+                                        <div class="pt-node" data-node="server">
+                                            <span class="pt-node-led up" data-led="server"></span>
+                                            <svg viewBox="0 0 36 36" fill="none">
+                                                <rect x="7" y="4" width="22" height="8" rx="2" fill="#0f2942" stroke="#0284c7" stroke-width="1.3"/>
+                                                <rect x="7" y="14" width="22" height="8" rx="2" fill="#0f2942" stroke="#0284c7" stroke-width="1.3"/>
+                                                <rect x="7" y="24" width="22" height="8" rx="2" fill="#0f2942" stroke="#0284c7" stroke-width="1.3"/>
+                                                <circle cx="11" cy="8" r="1.3" fill="#34d399"/>
+                                                <circle cx="11" cy="18" r="1.3" fill="#34d399"/>
+                                                <circle cx="11" cy="28" r="1.3" fill="#38bdf8"/>
+                                                <line x1="16" y1="8" x2="25" y2="8" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+                                                <line x1="16" y1="18" x2="25" y2="18" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+                                                <line x1="16" y1="28" x2="25" y2="28" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                            <span class="pt-node-title">Servidor</span>
+                                            <span class="pt-node-ip">192.168.1.10</span>
+                                        </div>
+
+                                        <!-- PC-2 (Derecha) -->
+                                        <div class="pt-node" data-node="pc2">
+                                            <span class="pt-node-led" data-led="pc2"></span>
+                                            <svg viewBox="0 0 36 36" fill="none">
+                                                <rect x="4" y="5" width="28" height="19" rx="3.2" fill="#0f2942" stroke="#0284c7" stroke-width="1.6"/>
+                                                <rect x="6.5" y="7.5" width="23" height="14" rx="1.6" fill="#38bdf8"/>
+                                                <path d="M7 8h11l-5 13H7V8z" fill="#7dd3fc" opacity="0.55"/>
+                                                <rect x="15" y="24" width="6" height="4" fill="#64748b"/>
+                                                <rect x="9" y="28" width="18" height="2.8" rx="1.4" fill="#334155"/>
+                                                <circle cx="27" cy="22.3" r="1" fill="#34d399"/>
+                                            </svg>
+                                            <span class="pt-node-title">PC-2</span>
+                                            <span class="pt-node-ip" data-ip-label="pc2">192.168.1.12</span>
+                                        </div>
+
+                                        <!-- Micro-panel interactivo para PCs, Servidor y equipos extra -->
+                                        <div class="pt-device-panel" id="ptDevicePanel">
+                                            <div class="pt-panel-head">
+                                                <span id="ptPanelTitle">Configuración</span>
+                                                <button type="button" class="pt-panel-close" id="ptPanelCloseBtn" aria-label="Cerrar panel">
+                                                    <i class="fas fa-xmark"></i>
+                                                </button>
+                                            </div>
+                                            <div class="pt-panel-body" id="ptPanelBody"></div>
+                                        </div>
+
+                                        <!-- Mini CLI limpia para Router IOS y Terminal -->
+                                        <div class="pt-cli-drawer" id="ptCliDrawer">
+                                            <div class="pt-cli-top">
+                                                <span id="ptCliTitle">Cisco IOS CLI</span>
+                                                <div class="pt-cli-actions">
+                                                    <button type="button" class="pt-hint-btn" id="ptCliHintBtn">
+                                                        Pista
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        class="pt-cli-close"
+                                                        id="ptCliCloseBtn"
+                                                        aria-label="Cerrar consola"
+                                                    >
+                                                        <i class="fas fa-xmark"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="pt-cli-chips" id="ptCliChips"></div>
+                                            <div class="pt-cli-log" id="ptCliLog"></div>
+                                            <form class="pt-cli-form" id="ptCliForm" autocomplete="off">
+                                                <span class="pt-cli-prompt" id="ptCliPrompt">Router&gt;</span>
+                                                <input
+                                                    type="text"
+                                                    class="pt-cli-input"
+                                                    id="ptCliInput"
+                                                    placeholder="Escribe comando o clica una pista arriba..."
+                                                />
+                                                <button type="submit" class="pt-cli-send" aria-label="Ejecutar comando">
+                                                    ↵
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+
+                                    <!-- Reto visible y 3 micro-pasos automáticos -->
+                                    <div class="pt-challenge-bar">
+                                        <p class="pt-challenge-text">
+                                            Te reto a armar un servidor, un switch, un router y 2 PCs (uno a cada lado)
+                                            y hacer que se comuniquen.
+                                        </p>
+                                        <div class="pt-steps-row">
+                                            <div class="pt-steps-list">
+                                                <span class="pt-step-pill" id="ptStep1">
+                                                    <i class="fas fa-check"></i> 1. Conectar equipos
+                                                </span>
+                                                <span class="pt-step-pill" id="ptStep2">
+                                                    <i class="fas fa-check"></i> 2. Levantar Router (CLI)
+                                                </span>
+                                                <span class="pt-step-pill" id="ptStep3">
+                                                    <i class="fas fa-check"></i> 3. Ping al Servidor
+                                                </span>
+                                            </div>
+                                            <span class="pt-win-badge" id="ptWinBadge">
+                                                <i class="fas fa-circle-check"></i> ¡Red comunicada con éxito!
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <div class="project-header-line">
+                            <h2>Scripts pensados para el día a día</h2>
+                        </div>
+                        <div class="project-tags" id="dynamicScriptTags">
+                            <span class="tag-pill">BASH / LINUX</span>
+                            <span class="tag-pill">LINUWU-SENSE</span>
+                            <span class="tag-pill">CACHYOS</span>
+                        </div>
+                        <p class="project-desc" id="dynamicScriptDesc">
+                            Controlador térmico Frutiger Aero creado para mi Acer Nitro V15 en CachyOS. Regula al vuelo
+                            las turbinas y los perfiles de frecuencia del Core i9 y la RTX 5050.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- =========================================================
+                     TARJETA 2: VIDEOJUEGO EN DESARROLLO (GODOT 4)
+                     ========================================================= -->
+                <article class="ios-glass project-card showcase-card reveal">
+                    <button
+                        type="button"
+                        class="project-media-btn"
+                        data-lightbox="Juego.png"
+                        data-alt="Videojuego en desarrollo con Godot 4"
+                        aria-label="Ver imagen del videojuego en grande"
+                    >
+                        <img src="Juego.png" alt="Videojuego en desarrollo con Godot 4" loading="lazy" />
+                    </button>
+                    <div class="project-body">
+                        <div class="project-header-line">
+                            <h2>Videojuego en Desarrollo (Godot 4)</h2>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag-pill">GODOT 4</span>
+                            <span class="tag-pill">GDSCRIPT</span>
+                            <span class="tag-pill">DISEÑO 3D</span>
+                        </div>
+                        <p class="project-desc">
+                            Proyecto personal en primera persona desarrollado en Godot 4 donde practico mecánicas en
+                            GDScript, diseño de niveles, iluminación ambiental y narrativa interactiva.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- =========================================================
+                     TARJETA 3: CLEMENTINE — AGENTE IA
+                     ========================================================= -->
+                <article class="ios-glass project-card showcase-card reveal">
+                    <button
+                        type="button"
+                        class="project-media-btn"
+                        data-lightbox="Clementine1.png"
+                        data-alt="Clementine — Agente IA local"
+                        aria-label="Ver imagen de Clementine IA en grande"
+                    >
+                        <img src="Clementine1.png" alt="Clementine — Agente IA" loading="lazy" />
+                    </button>
+                    <div class="project-body">
+                        <div class="project-header-line">
+                            <h2>Clementine — Agente IA</h2>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag-pill">PYTHON</span>
+                            <span class="tag-pill">OLLAMA</span>
+                            <span class="tag-pill">SUPABASE</span>
+                        </div>
+                        <p class="project-desc">
+                            Asistente personal escrito en Python que ejecuta modelos de lenguaje localmente sobre GPU
+                            con Ollama y conserva memoria contextual mediante Supabase.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- =========================================================
+                     TARJETA 4: PORTAFOLIO WEB PERSONAL
+                     ========================================================= -->
+                <article class="ios-glass project-card showcase-card reveal">
+                    <button
+                        type="button"
+                        class="project-media-btn"
+                        data-lightbox="Fotodeincio.png"
+                        data-alt="Portafolio Web Personal de Giomar Huacho"
+                        aria-label="Ver vista previa del portafolio web en grande"
+                    >
+                        <img src="Fotodeincio.png" alt="Portafolio Web Personal" loading="lazy" />
+                    </button>
+                    <div class="project-body">
+                        <div class="project-header-line">
+                            <h2>Portafolio Web Personal</h2>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag-pill">HTML / CSS</span>
+                            <span class="tag-pill">WEBGL</span>
+                            <span class="tag-pill">GITHUB PAGES</span>
+                        </div>
+                        <p class="project-desc">
+                            Diseño y maquetación desde cero de esta web personal con estética de cristal, simulación
+                            fluida de agua en WebGL y despliegue directo en GitHub Pages.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <div class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+            <button type="button" class="lightbox-close-btn" aria-label="Cerrar vista ampliada">
+                <i class="fas fa-xmark"></i> Cerrar
+            </button>
+            <img alt="" />
+        </div>
+
+        <script src="app.js"></script>
+        <script src="portfolio.js"></script>
+    </body>
+</html>

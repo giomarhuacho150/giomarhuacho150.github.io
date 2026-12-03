@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Portafolio personal de Giomar Huacho — Sistemas Microinformáticos y Redes (SMIX)."
+        />
+        <meta property="og:title" content="Giomar Huacho | Portafolio Personal" />
+        <meta property="og:description" content="Hardware, redes Cisco, Linux y proyectos personales." />
+        <title>Giomar Huacho | Portafolio Personal</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <div class="ripple-background" aria-hidden="true"></div>
+
+        <button id="toggle-water" class="water-pill-btn" type="button" aria-pressed="true">
+            <span class="status-dot"></span>
+            <span class="water-label">Agua</span>
+        </button>
+
+        <nav class="island-nav" aria-label="Navegación principal">
+            <a href="index.html" class="island-logo">GSC</a>
+            <span class="island-divider" aria-hidden="true"></span>
+            <div class="island-links">
+                <a href="index.html" class="island-link active" aria-current="page">Home</a>
+                <a href="cv.html" class="island-link">Currículum</a>
+                <a href="portafolio.html" class="island-link">Portafolio</a>
+                <a href="contacto.html" class="island-link">Contacto</a>
+            </div>
+        </nav>
+
+        <main>
+            <section class="hero" aria-label="Bienvenida">
+                <div class="hero-content">
+                    <h1 class="title-main">Giomar Huacho</h1>
+                    <p class="subtitle-main">PORTAFOLIO PERSONAL</p>
+                </div>
+
+                <a href="#sobre-mi" class="scroll-explore-btn" aria-label="Explorar presentación">
+                    <span class="explore-pill">Explorar</span>
+                    <span class="explore-arrows" aria-hidden="true">
+                        <i class="fas fa-chevron-down"></i>
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </a>
+            </section>
+
+            <div class="home-container">
+                <section id="sobre-mi">
+                    <article class="ios-glass about-card reveal">
+                        <span class="section-eyebrow">Presentación</span>
+                        <h2>Sobre mí</h2>
+                        <p>
+                            Me apasiona entender cómo funciona la tecnología por dentro: desde diagnosticar hardware en
+                            banco de pruebas hasta configurar redes Cisco y afinar entornos Linux a medida.
+                        </p>
+                        <p>
+                            Disfruto construyendo herramientas sencillas y útiles para el día a día. Fuera de la
+                            pantalla dedico mi tiempo libre a tocar el piano, jugar al ajedrez y practicar golf.
+                        </p>
+                    </article>
+                </section>
+            </div>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>
